@@ -1,0 +1,87 @@
+/*
+
+filename: Nyan Pyho Aung
+
+author: Nyan Phyo Aung
+
+created: 8.4.2026
+
+last modified: 11.4.2026
+
+description: Basic HTML Structures
+
+*/
+
+/* page style and theme */
+* {
+  color: #2F4F4F;
+  font-family: calibri, sans-serif;
+}
+
+aside, footer {
+    font-style: italic; 
+}
+
+/* disappearing aside text*/
+aside:hover {
+    display: none;
+}
+
+/* headers style adjustment*/
+h1, h2, h3 {
+    font-family: arial, sans-serif;
+}
+h1{
+    color: purple;
+}
+h2{
+    color:rgb(0,128,128);
+    font-size: 1.5em;
+    font-weight: bold;
+}
+#headings{
+    color: red;
+}
+
+/* menu bar styling */
+nav a {
+        text-decoration: none;
+        padding:0.2em 0.6em;
+        border: 3px solid #ccc;
+        border-radius: 8px;
+}
+nav a:hover {
+    background-color: lightblue;
+    border: 3px solid darkblue;
+}
+nav{
+    padding-bottom: 3px;
+}
+hr{
+    height: 1px;
+    background-color: rgb(64, 139, 219);
+}
+
+/* highlighted inlined text */
+.special{
+    color: darkorange;
+    font-weight: bold;
+}
+
+/* Table styling */
+table,th, td{
+    border: 1px solid black;
+}
+.month{
+    text-align: right;
+}
+
+/* LIst styling */
+ol ul{
+    list-style-type: square;
+}
+
+/* image header aligning */
+#images {
+         text-align : center;
+         }
